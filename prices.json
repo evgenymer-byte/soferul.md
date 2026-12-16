@@ -1,8 +1,8 @@
 {
-  "benzin95": 28.47,
-  "diesel": 29.21,
-  "gpl": 14.2,
-  "fallback": true,
-  "updated": "15.12.2026 08:24 UTC",
-  "valid_from": "15.12.2026"
+  "benzin95": 28.21,
+  "diesel": 28.96,
+  "gpl": null,
+  "fallback": false,
+  "updated": "16.12.2026 04:58 UTC",
+  "valid_from": "16.12.2026"
 }
